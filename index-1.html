@@ -171,7 +171,7 @@ button,.btn,input,select,textarea{font-size:15px;font-weight:500}b{font-weight:7
 <div id="msgs"><div class="bigorb"><i></i><i></i><i></i></div></div><div class="ib"><input id="q" placeholder="سوال درسی‌ات را بپرس..." onkeydown="if(event.key=='Enter')ask()"><button class="pr" onclick="ask()">➤</button></div></section>
 <script>
 const $=s=>document.querySelector(s),E=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const chkAdmin=p=>['mostafaghazizadeh','mostafaqazizadeh'].includes(String(p).toLowerCase().replace(/[\s_\-.]/g,''));let db=null,sample=null,me=null,users=[],news=[],view='home',sel={},tab='student',err='';
+const chkAdmin=p=>String(p)==='fJGubd9i,he';let db=null,sample=null,me=null,users=[],news=[],view='home',sel={},tab='student',err='';
 const LS={g:k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},s:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 me=LS.g('me')||null;users=LS.g('users')||[];news=LS.g('news')||[];
 const BOOKS={
